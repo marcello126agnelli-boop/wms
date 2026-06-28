@@ -1,0 +1,4 @@
+C:\Users\marce\AppData\Local\Microsoft\WindowsApps\winget.exe
+C:\Users\marce\AppData\Local\Microsoft\WindowsApps\python.exe
+INFORMAÄÂES: n∆o foi poss°vel localizar arquivos para o(s) padr∆o(‰es) especificado(s).
+INFORMAÄÂES: n∆o foi poss°vel localizar arquivos para o(s) padr∆o(‰es) especificado(s).
